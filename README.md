@@ -52,7 +52,7 @@ Actualmente estudiante de **Ingenieria Software en SENATI** y **Data Analyst**, 
   </a>
 
   <a href="https://github.com/Brashkie/Sythrall">
-    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Sythrall&theme=github_dark&hide_border=true" alt="codewatch-pro"/>
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Sythrall&theme=github_dark&hide_border=true" alt="Sythrall"/>
   </a>
 
   <a href="https://github.com/Brashkie/Avenix-Multi">
@@ -69,6 +69,30 @@ Actualmente estudiante de **Ingenieria Software en SENATI** y **Data Analyst**, 
 
   <a href="https://github.com/Brashkie/HepeinBaileys">
     <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=HepeinBaileys&theme=apprentice&hide_border=true" alt="HepeinBaileys"/>
+  </a>
+
+  <a href="https://github.com/Brashkie/vekziun">
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=vekziun&theme=radical&hide_border=true" alt="Vekziun"/>
+  </a>
+
+  <a href="https://github.com/Brashkie/strenor">
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=strenor&theme=tokyonight&hide_border=true" alt="Strenor"/>
+  </a>
+
+  <a href="https://github.com/Brashkie/Intellivium">
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Intellivium&theme=merko&hide_border=true" alt="Intellivium"/>
+  </a>
+
+  <a href="https://github.com/Brashkie/kryx-codecs-opus">
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-codecs-opus&theme=midnight-purple&hide_border=true" alt="Kryx Codecs Opus"/>
+  </a>
+
+  <a href="https://github.com/Brashkie/DataHarvest">
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=DataHarvest&theme=algolia&hide_border=true" alt="DataHarvest"/>
+  </a>
+
+  <a href="https://github.com/Brashkie/signalis-codec">
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-codec&theme=vue-dark&hide_border=true" alt="signalis-codec"/>
   </a>
 </p>
 
