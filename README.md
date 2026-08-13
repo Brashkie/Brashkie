@@ -52,7 +52,7 @@ Actualmente estudiante de **Ingenieria Software en SENATI** y **Data Analyst**, 
   </a>
 
   <a href="https://github.com/Brashkie/Sythrall">
-    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=codewatch-pro&theme=github_dark&hide_border=true" alt="codewatch-pro"/>
+    <img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Sythrall&theme=github_dark&hide_border=true" alt="codewatch-pro"/>
   </a>
 
   <a href="https://github.com/Brashkie/Avenix-Multi">
