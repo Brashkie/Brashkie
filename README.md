@@ -1,10 +1,8 @@
-<img width="100%" src="https://raw.githubusercontent.com/Brashkie/module/main/download/banner/animated/000022.gif"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,100:00C9FF&height=200&section=header&text=Brashkie&fontSize=70&fontColor=ffffff&fontAlignY=36&desc=Desarrollador%20Full-Stack%20%E2%80%94%20Rust%20%2B%20TypeScript%20%E2%80%94%20Alto%20Rendimiento&descAlignY=58&descSize=18" width="100%"/>
 
 <div align="center">
 
-# Hola, soy **Brashkie**
-
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E9F7&center=true&vCenter=true&width=600&lines=Desarrollador+Full-Stack;Rust+%2B+TypeScript+%E2%80%94+Alto+Rendimiento;Fundador+de+Hepein+Oficial;Hasta+el+l%C3%ADmite+del+hardware" alt="Typing SVG" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=00E9F7&center=true&vCenter=true&width=600&lines=Fundador+de+Hepein+Oficial;Hasta+el+l%C3%ADmite+del+hardware" alt="Typing SVG" /></a>
 
 [![GitHub followers](https://img.shields.io/github/followers/Brashkie?style=social)](https://github.com/Brashkie)
 [![GitHub stars](https://img.shields.io/github/stars/Brashkie?style=social)](https://github.com/Brashkie)
@@ -27,94 +25,79 @@ Construyo **backends en Rust**, **frontends en TypeScript** y **librerías nativ
 
 ---
 
-## Ecosistemas
+## Proyectos
 
-| Ecosistema | Qué es | Repos principales |
-| --- | --- | --- |
-| **Hepein** | Bots de WhatsApp e infraestructura | [WinsiBot](https://github.com/Brashkie/WinsiBot) · [HepeinBaileys](https://github.com/Brashkie/HepeinBaileys) · [HepeinBot-PRO](https://github.com/Brashkie/HepeinBot-PRO) · [waproto](https://github.com/Brashkie/waproto) · [module-data](https://github.com/Brashkie/module-data) · [module-media](https://github.com/Brashkie/module-media) |
-| **Signalis** | Signal Protocol en TypeScript + Rust | [signalis](https://github.com/Brashkie/signalis) · [signalis-core](https://github.com/Brashkie/signalis-core) · [signalis-noise](https://github.com/Brashkie/signalis-noise) · [signalis-codec](https://github.com/Brashkie/signalis-codec) · [signalis-storage](https://github.com/Brashkie/signalis-storage) |
-| **Kryx** | Motor multimedia Rust + Zig para Node.js | [kryx-core](https://github.com/Brashkie/kryx-core) · [kryx-codecs](https://github.com/Brashkie/kryx-codecs) · [kryx-codecs-opus](https://github.com/Brashkie/kryx-codecs-opus) · [kryx-wav](https://github.com/Brashkie/kryx-wav) · [kryx-ogg](https://github.com/Brashkie/kryx-ogg) |
-| **Herramientas Node.js** | Librerías nativas y CLIs | [ansimax](https://github.com/Brashkie/ansimax) · [strenor](https://github.com/Brashkie/strenor) · [vekziun](https://github.com/Brashkie/vekziun) · [ws](https://github.com/Brashkie/ws) · [ultra-parquet-converter](https://github.com/Brashkie/ultra-parquet-converter) |
-| **Plataformas y datos** | Apps web, APIs e IA | [DataHarvest](https://github.com/Brashkie/DataHarvest) · [Sythrall](https://github.com/Brashkie/Sythrall) · [ApexVision-Core](https://github.com/Brashkie/ApexVision-Core) · [Intellivium](https://github.com/Brashkie/Intellivium) · [Avenix-Multi](https://github.com/Brashkie/Avenix-Multi) |
+### Bots de WhatsApp — Hepein
 
----
+<p>
+  <a href="https://github.com/Brashkie/WinsiBot"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=WinsiBot&show_owner=false" alt="WinsiBot"/></a>
+  <a href="https://github.com/Brashkie/HepeinBaileys"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=HepeinBaileys&show_owner=false" alt="HepeinBaileys"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/HepeinBot-PRO"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=HepeinBot-PRO&show_owner=false" alt="HepeinBot-PRO"/></a>
+  <a href="https://github.com/Brashkie/waproto"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=waproto&show_owner=false" alt="waproto"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/module-data"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=module-data&show_owner=false" alt="module-data"/></a>
+  <a href="https://github.com/Brashkie/module-media"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=module-media&show_owner=false" alt="module-media"/></a>
+</p>
 
-## Proyectos destacados
+### Criptografía — Signalis
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p>
+  <a href="https://github.com/Brashkie/signalis"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis&show_owner=false" alt="signalis"/></a>
+  <a href="https://github.com/Brashkie/signalis-core"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-core&show_owner=false" alt="signalis-core"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/signalis-noise"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-noise&show_owner=false" alt="signalis-noise"/></a>
+  <a href="https://github.com/Brashkie/signalis-codec"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-codec&show_owner=false" alt="signalis-codec"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/signalis-storage"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-storage&show_owner=false" alt="signalis-storage"/></a>
+</p>
 
-### [WinsiBot](https://github.com/Brashkie/WinsiBot)
-Bot de WhatsApp con IA, gacha, RPG y economía para grupos muy activos. Se instala con `npm install`, con binarios precompilados para **6 plataformas** (Termux incluido).
+### Multimedia — Kryx
 
-`TypeScript` `Rust`
+<p>
+  <a href="https://github.com/Brashkie/kryx-core"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-core&show_owner=false" alt="kryx-core"/></a>
+  <a href="https://github.com/Brashkie/kryx-codecs"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-codecs&show_owner=false" alt="kryx-codecs"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/kryx-codecs-opus"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-codecs-opus&show_owner=false" alt="kryx-codecs-opus"/></a>
+  <a href="https://github.com/Brashkie/kryx-wav"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-wav&show_owner=false" alt="kryx-wav"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/kryx-ogg"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-ogg&show_owner=false" alt="kryx-ogg"/></a>
+</p>
 
-</td>
-<td width="50%" valign="top">
+### Herramientas para Node.js
 
-### [ansimax](https://www.npmjs.com/package/ansimax)
-Framework para terminales y CLIs: estilos ANSI, color de 24 bits, gradientes, animaciones, menús, tablas y layouts.
+<p>
+  <a href="https://github.com/Brashkie/ansimax"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ansimax&show_owner=false" alt="ansimax"/></a>
+  <a href="https://github.com/Brashkie/strenor"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=strenor&show_owner=false" alt="strenor"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/vekziun"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=vekziun&show_owner=false" alt="vekziun"/></a>
+  <a href="https://github.com/Brashkie/ws"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ws&show_owner=false" alt="ws"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/ultra-parquet-converter"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ultra-parquet-converter&show_owner=false" alt="ultra-parquet-converter"/></a>
+</p>
 
-`TypeScript` ![downloads](https://img.shields.io/npm/dt/ansimax?style=flat-square&label=descargas)
+### Plataformas, datos e IA
 
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [strenor](https://github.com/Brashkie/strenor)
-Base de datos key-value embebida para Node.js, escrita en Rust. En proceso: sin servidor y sin configuración.
-
-`Rust` `napi-rs`
-
-</td>
-<td valign="top">
-
-### [signalis-core](https://www.npmjs.com/package/@brashkie/signalis-core)
-Primitivas criptográficas del Signal Protocol en Rust para Node.js. Base de X3DH, Double Ratchet y Sender Keys en [signalis](https://github.com/Brashkie/signalis).
-
-`Rust` `TypeScript` ![downloads](https://img.shields.io/npm/dt/@brashkie/signalis-core?style=flat-square&label=descargas)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [kryx-core](https://www.npmjs.com/package/@kryxjs/core)
-Base del ecosistema multimedia Kryx: buffers zero-copy, pipelines asíncronos, sincronización A/V y puente FFI.
-
-`Rust` `Zig` ![downloads](https://img.shields.io/npm/dt/@kryxjs/core?style=flat-square&label=descargas)
-
-</td>
-<td valign="top">
-
-### [ultra-parquet-converter](https://www.npmjs.com/package/ultra-parquet-converter)
-Convierte CSV, XLSX, JSON, XML, TXT y LOG a Parquet. Arquitectura híbrida Node.js + Python + Apache Arrow, pensada para ETL.
-
-`JavaScript` `Python` ![downloads](https://img.shields.io/npm/dt/ultra-parquet-converter?style=flat-square&label=descargas)
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### [DataHarvest](https://github.com/Brashkie/DataHarvest)
-Plataforma de web scraping y analítica: Flask + Celery, React/TanStack, PostgreSQL, Playwright y un rate-limiter en Rust/Axum.
-
-`Python` `TypeScript` `Rust`
-
-</td>
-<td valign="top">
-
-### [ws](https://www.npmjs.com/package/@brashkie/ws)
-Implementación de WebSocket (RFC 6455) en TypeScript puro, sin dependencias y con control total del protocolo.
-
-`TypeScript` ![downloads](https://img.shields.io/npm/dt/@brashkie/ws?style=flat-square&label=descargas)
-
-</td>
-</tr>
-</table>
+<p>
+  <a href="https://github.com/Brashkie/DataHarvest"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=DataHarvest&show_owner=false" alt="DataHarvest"/></a>
+  <a href="https://github.com/Brashkie/Sythrall"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Sythrall&show_owner=false" alt="Sythrall"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/ApexVision-Core"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ApexVision-Core&show_owner=false" alt="ApexVision-Core"/></a>
+  <a href="https://github.com/Brashkie/Intellivium"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Intellivium&show_owner=false" alt="Intellivium"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/EntheviaX"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=EntheviaX&show_owner=false" alt="EntheviaX"/></a>
+  <a href="https://github.com/Brashkie/Avenix-Multi"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Avenix-Multi&show_owner=false" alt="Avenix-Multi"/></a>
+</p>
 
 ---
 
@@ -263,4 +246,4 @@ Perú · Comunidad de Discord: *próximamente*
 
 </div>
 
-<img width="100%" src="https://raw.githubusercontent.com/Brashkie/module/main/download/banner/animated/000058.gif"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C9FF,100:6C63FF&height=120&section=footer" width="100%"/>
