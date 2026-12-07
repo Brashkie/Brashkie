@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-label="Lenguajes más usados">
+  <title>Lenguajes más usados</title>
+  <style>
+    .h { font: 600 18px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #0969da; }
+    .k { font: 400 13px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #1f2328; }
+    .p { fill: #57606a; }
+  </style>
+  <rect x="0.5" y="0.5" width="399" height="169" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="25" y="38" class="h">Lenguajes más usados</text>
+  <clipPath id="c"><rect x="25" y="54" width="350" height="8" rx="4"/></clipPath>
+  <g clip-path="url(#c)"><rect x="25" y="54" width="148.07692307692307" height="8" fill="#3178c6"/><rect x="173.07692307692307" y="54" width="121.15384615384615" height="8" fill="#dea584"/><rect x="294.2307692307692" y="54" width="53.84615384615385" height="8" fill="#f1e05a"/><rect x="348.0769230769231" y="54" width="26.923076923076923" height="8" fill="#3572A5"/></g>
+  <circle cx="30" cy="88" r="5" fill="#3178c6"/><text x="41" y="92" class="k">TypeScript <tspan class="p">42.3%</tspan></text>
+  <circle cx="210" cy="88" r="5" fill="#dea584"/><text x="221" y="92" class="k">Rust <tspan class="p">34.6%</tspan></text>
+  <circle cx="30" cy="114" r="5" fill="#f1e05a"/><text x="41" y="118" class="k">JavaScript <tspan class="p">15.4%</tspan></text>
+  <circle cx="210" cy="114" r="5" fill="#3572A5"/><text x="221" y="118" class="k">Python <tspan class="p">7.7%</tspan></text>
+</svg>

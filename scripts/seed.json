@@ -1,0 +1,32 @@
+{
+  "followers": 0,
+  "repos": [
+    {"name": "WinsiBot", "description": "Bot de WhatsApp con IA, gacha, RPG y economía para grupos muy activos. TypeScript · Rust, binarios precompilados para 6 plataformas.", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "HepeinBaileys", "description": "Fork empresarial de Baileys con soporte multi-sesión, listo para Azure/AWS.", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "HepeinBot-PRO", "description": "Bot de WhatsApp con IA, comandos personalizados y múltiples funcionalidades.", "language": "JavaScript", "stars": 0, "forks": 0},
+    {"name": "waproto", "description": "Lazy, zero-copy WhatsApp protocol message models — part of the Hepein ecosystem", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "module-data", "description": "Versioned JSON (+ MessagePack) datasets for Hepein WhatsApp bot infrastructure — roll/gacha, character info, and random content.", "language": "JavaScript", "stars": 0, "forks": 0},
+    {"name": "module-media", "description": "Self-hosted media assets (images, GIFs, videos) for Hepein WhatsApp bot infrastructure. Sibling of module-data.", "language": "JavaScript", "stars": 0, "forks": 0},
+    {"name": "signalis", "description": "Signal Protocol implementation in TypeScript — Identity Keys + PreKeys + X3DH + Double Ratchet + Sender Keys", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "signalis-core", "description": "Cryptographic primitives for the Signal Protocol — Rust-powered Node.js library", "language": "TypeScript", "stars": 1, "forks": 0},
+    {"name": "signalis-noise", "description": "Noise Protocol Framework (XX, IK, NK, KK) built on signalis-core. Verified against the official Noise test vectors.", "language": "TypeScript", "stars": 1, "forks": 0},
+    {"name": "signalis-codec", "description": "Safe, Rust-powered protobuf wire codec with bounds-checking and depth limiting.", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "signalis-storage", "description": "Decoupled storage layer for Signalis — Signal-Protocol store interfaces with in-memory and on-disk implementations.", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "kryx-core", "description": "Foundational layer of the Kryx multimedia ecosystem — zero-copy buffers, async pipelines, A/V sync, and FFI bridge.", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "kryx-codecs", "description": "Codec framework for the Kryx multimedia ecosystem — registry, decoder/encoder traits, and built-in PCM codecs.", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "kryx-codecs-opus", "description": "Opus audio encoder/decoder for the Kryx multimedia ecosystem — bindings to libopus 1.5.2 via Zig FFI", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "kryx-wav", "description": "A small, dependency-free WAV (RIFF/WAVE) reader and writer — pure Rust core with a TypeScript SDK.", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "kryx-ogg", "description": "A small, dependency-free Ogg container reader and writer — pure Rust core with a TypeScript SDK.", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "ansimax", "description": "Librería de renderizado ANSI con pipeline de efectos, control de frames, motor de animación, soporte 24-bit color y templates visuales.", "language": "TypeScript", "stars": 4, "forks": 0},
+    {"name": "strenor", "description": "Embedded high-performance key-value store for Node.js, powered by Rust. In-process, no server, no config.", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "vekziun", "description": "Compila y publica addons NAPI-RS multiplataforma con un contrato único triple→suffix→package.", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "ws", "description": "Cliente WebSocket (RFC 6455) en TypeScript puro. Cero dependencias.", "language": "TypeScript", "stars": 0, "forks": 0},
+    {"name": "ultra-parquet-converter", "description": "Un paquete NPM profesional y completo que usa Python internamente para las conversiones a Parquet", "language": "Python", "stars": 0, "forks": 0},
+    {"name": "DataHarvest", "description": "Professional web scraping & data analytics platform — Flask + Celery + React/TanStack + PostgreSQL + Playwright.", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "Sythrall", "description": "Enterprise code intelligence platform. Frontend: Vite + TypeScript · Backend: FastAPI + Python · Dockerized", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "ApexVision-Core", "description": "Enterprise computer vision API — 7 ML models (YOLO, CLIP, OCR, Face, Embed, Depth, SAM) · FastAPI · Celery", "language": "Python", "stars": 0, "forks": 0},
+    {"name": "Intellivium", "description": "A high-performance Deep Learning framework with a Rust core, native to the Node.js ecosystem.", "language": "Rust", "stars": 0, "forks": 0},
+    {"name": "EntheviaX", "description": "QuantixJS: computación científica para JavaScript y TypeScript. Numérico, datos, simbólico, gráficos y paralelo.", "language": null, "stars": 0, "forks": 0},
+    {"name": "Avenix-Multi", "description": "Infraestructura modular para bots y APIs escalables.", "language": "JavaScript", "stars": 0, "forks": 0}
+  ]
+}

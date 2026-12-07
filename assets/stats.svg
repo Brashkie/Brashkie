@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-label="Estadísticas de GitHub">
+  <title>Estadísticas de GitHub</title>
+  <style>
+    .h { font: 600 18px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #0969da; }
+    .k { font: 400 14px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #57606a; }
+    .v { font: 600 14px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #1f2328; }
+  </style>
+  <rect x="0.5" y="0.5" width="399" height="169" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <text x="25" y="38" class="h">Estadísticas de GitHub</text>
+  <text x="25" y="72" class="k">Repositorios públicos</text><text x="375" y="72" text-anchor="end" class="v">27</text>
+  <text x="25" y="98" class="k">Estrellas totales</text><text x="375" y="98" text-anchor="end" class="v">6</text>
+  <text x="25" y="124" class="k">Forks totales</text><text x="375" y="124" text-anchor="end" class="v">0</text>
+  <text x="25" y="150" class="k">Seguidores</text><text x="375" y="150" text-anchor="end" class="v">0</text>
+</svg>

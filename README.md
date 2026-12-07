@@ -30,73 +30,73 @@ Construyo **backends en Rust**, **frontends en TypeScript** y **librerías nativ
 ### Bots de WhatsApp — Hepein
 
 <p>
-  <a href="https://github.com/Brashkie/WinsiBot"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=WinsiBot&show_owner=false" alt="WinsiBot"/></a>
-  <a href="https://github.com/Brashkie/HepeinBaileys"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=HepeinBaileys&show_owner=false" alt="HepeinBaileys"/></a>
+  <a href="https://github.com/Brashkie/WinsiBot"><img width="49%" src="./assets/cards/WinsiBot.svg" alt="WinsiBot"/></a>
+  <a href="https://github.com/Brashkie/HepeinBaileys"><img width="49%" src="./assets/cards/HepeinBaileys.svg" alt="HepeinBaileys"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/HepeinBot-PRO"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=HepeinBot-PRO&show_owner=false" alt="HepeinBot-PRO"/></a>
-  <a href="https://github.com/Brashkie/waproto"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=waproto&show_owner=false" alt="waproto"/></a>
+  <a href="https://github.com/Brashkie/HepeinBot-PRO"><img width="49%" src="./assets/cards/HepeinBot-PRO.svg" alt="HepeinBot-PRO"/></a>
+  <a href="https://github.com/Brashkie/waproto"><img width="49%" src="./assets/cards/waproto.svg" alt="waproto"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/module-data"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=module-data&show_owner=false" alt="module-data"/></a>
-  <a href="https://github.com/Brashkie/module-media"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=module-media&show_owner=false" alt="module-media"/></a>
+  <a href="https://github.com/Brashkie/module-data"><img width="49%" src="./assets/cards/module-data.svg" alt="module-data"/></a>
+  <a href="https://github.com/Brashkie/module-media"><img width="49%" src="./assets/cards/module-media.svg" alt="module-media"/></a>
 </p>
 
 ### Criptografía — Signalis
 
 <p>
-  <a href="https://github.com/Brashkie/signalis"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis&show_owner=false" alt="signalis"/></a>
-  <a href="https://github.com/Brashkie/signalis-core"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-core&show_owner=false" alt="signalis-core"/></a>
+  <a href="https://github.com/Brashkie/signalis"><img width="49%" src="./assets/cards/signalis.svg" alt="signalis"/></a>
+  <a href="https://github.com/Brashkie/signalis-core"><img width="49%" src="./assets/cards/signalis-core.svg" alt="signalis-core"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/signalis-noise"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-noise&show_owner=false" alt="signalis-noise"/></a>
-  <a href="https://github.com/Brashkie/signalis-codec"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-codec&show_owner=false" alt="signalis-codec"/></a>
+  <a href="https://github.com/Brashkie/signalis-noise"><img width="49%" src="./assets/cards/signalis-noise.svg" alt="signalis-noise"/></a>
+  <a href="https://github.com/Brashkie/signalis-codec"><img width="49%" src="./assets/cards/signalis-codec.svg" alt="signalis-codec"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/signalis-storage"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=signalis-storage&show_owner=false" alt="signalis-storage"/></a>
+  <a href="https://github.com/Brashkie/signalis-storage"><img width="49%" src="./assets/cards/signalis-storage.svg" alt="signalis-storage"/></a>
 </p>
 
 ### Multimedia — Kryx
 
 <p>
-  <a href="https://github.com/Brashkie/kryx-core"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-core&show_owner=false" alt="kryx-core"/></a>
-  <a href="https://github.com/Brashkie/kryx-codecs"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-codecs&show_owner=false" alt="kryx-codecs"/></a>
+  <a href="https://github.com/Brashkie/kryx-core"><img width="49%" src="./assets/cards/kryx-core.svg" alt="kryx-core"/></a>
+  <a href="https://github.com/Brashkie/kryx-codecs"><img width="49%" src="./assets/cards/kryx-codecs.svg" alt="kryx-codecs"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/kryx-codecs-opus"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-codecs-opus&show_owner=false" alt="kryx-codecs-opus"/></a>
-  <a href="https://github.com/Brashkie/kryx-wav"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-wav&show_owner=false" alt="kryx-wav"/></a>
+  <a href="https://github.com/Brashkie/kryx-codecs-opus"><img width="49%" src="./assets/cards/kryx-codecs-opus.svg" alt="kryx-codecs-opus"/></a>
+  <a href="https://github.com/Brashkie/kryx-wav"><img width="49%" src="./assets/cards/kryx-wav.svg" alt="kryx-wav"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/kryx-ogg"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=kryx-ogg&show_owner=false" alt="kryx-ogg"/></a>
+  <a href="https://github.com/Brashkie/kryx-ogg"><img width="49%" src="./assets/cards/kryx-ogg.svg" alt="kryx-ogg"/></a>
 </p>
 
 ### Herramientas para Node.js
 
 <p>
-  <a href="https://github.com/Brashkie/ansimax"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ansimax&show_owner=false" alt="ansimax"/></a>
-  <a href="https://github.com/Brashkie/strenor"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=strenor&show_owner=false" alt="strenor"/></a>
+  <a href="https://github.com/Brashkie/ansimax"><img width="49%" src="./assets/cards/ansimax.svg" alt="ansimax"/></a>
+  <a href="https://github.com/Brashkie/strenor"><img width="49%" src="./assets/cards/strenor.svg" alt="strenor"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/vekziun"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=vekziun&show_owner=false" alt="vekziun"/></a>
-  <a href="https://github.com/Brashkie/ws"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ws&show_owner=false" alt="ws"/></a>
+  <a href="https://github.com/Brashkie/vekziun"><img width="49%" src="./assets/cards/vekziun.svg" alt="vekziun"/></a>
+  <a href="https://github.com/Brashkie/ws"><img width="49%" src="./assets/cards/ws.svg" alt="ws"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/ultra-parquet-converter"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ultra-parquet-converter&show_owner=false" alt="ultra-parquet-converter"/></a>
+  <a href="https://github.com/Brashkie/ultra-parquet-converter"><img width="49%" src="./assets/cards/ultra-parquet-converter.svg" alt="ultra-parquet-converter"/></a>
 </p>
 
 ### Plataformas, datos e IA
 
 <p>
-  <a href="https://github.com/Brashkie/DataHarvest"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=DataHarvest&show_owner=false" alt="DataHarvest"/></a>
-  <a href="https://github.com/Brashkie/Sythrall"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Sythrall&show_owner=false" alt="Sythrall"/></a>
+  <a href="https://github.com/Brashkie/DataHarvest"><img width="49%" src="./assets/cards/DataHarvest.svg" alt="DataHarvest"/></a>
+  <a href="https://github.com/Brashkie/Sythrall"><img width="49%" src="./assets/cards/Sythrall.svg" alt="Sythrall"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/ApexVision-Core"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=ApexVision-Core&show_owner=false" alt="ApexVision-Core"/></a>
-  <a href="https://github.com/Brashkie/Intellivium"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Intellivium&show_owner=false" alt="Intellivium"/></a>
+  <a href="https://github.com/Brashkie/ApexVision-Core"><img width="49%" src="./assets/cards/ApexVision-Core.svg" alt="ApexVision-Core"/></a>
+  <a href="https://github.com/Brashkie/Intellivium"><img width="49%" src="./assets/cards/Intellivium.svg" alt="Intellivium"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/EntheviaX"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=EntheviaX&show_owner=false" alt="EntheviaX"/></a>
-  <a href="https://github.com/Brashkie/Avenix-Multi"><img width="49%" src="https://github-readme-stats-orcin-psi-72.vercel.app/api/pin/?username=Brashkie&repo=Avenix-Multi&show_owner=false" alt="Avenix-Multi"/></a>
+  <a href="https://github.com/Brashkie/EntheviaX"><img width="49%" src="./assets/cards/EntheviaX.svg" alt="EntheviaX"/></a>
+  <a href="https://github.com/Brashkie/Avenix-Multi"><img width="49%" src="./assets/cards/Avenix-Multi.svg" alt="Avenix-Multi"/></a>
 </p>
 
 ---
@@ -178,16 +178,10 @@ Explorando:  Julia · F# · C# · C++
 
 ## Estadísticas
 
-<div align="center">
-
-<img src="https://github-readme-stats-orcin-psi-72.vercel.app/api?username=Brashkie&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" height="165"/>
-<img src="https://github-readme-stats-orcin-psi-72.vercel.app/api/top-langs/?username=Brashkie&layout=compact&langs_count=10&theme=tokyonight&hide_border=true" height="165"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Brashkie&theme=tokyonight&hide_border=true" width="60%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Brashkie&theme=tokyo-night&hide_border=true" width="100%"/>
-
-</div>
+<p>
+  <img width="49%" src="./assets/stats.svg" alt="Estadísticas de GitHub"/>
+  <img width="49%" src="./assets/langs.svg" alt="Lenguajes más usados"/>
+</p>
 
 ---
 
