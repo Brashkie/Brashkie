@@ -60,10 +60,14 @@ Construyo **backends en Rust**, **frontends en TypeScript** y **librerías nativ
 
 <p>
   <a href="https://github.com/Brashkie/kryx-core"><img width="49%" src="./assets/cards/kryx-core.svg" alt="kryx-core"/></a>
-  <a href="https://github.com/Brashkie/kryx-codecs"><img width="49%" src="./assets/cards/kryx-codecs.svg" alt="kryx-codecs"/></a>
+  <a href="https://github.com/Brashkie/kryx-dsp"><img width="49%" src="./assets/cards/kryx-dsp.svg" alt="kryx-dsp"/></a>
 </p>
 <p>
+  <a href="https://github.com/Brashkie/kryx-codecs"><img width="49%" src="./assets/cards/kryx-codecs.svg" alt="kryx-codecs"/></a>
   <a href="https://github.com/Brashkie/kryx-codecs-opus"><img width="49%" src="./assets/cards/kryx-codecs-opus.svg" alt="kryx-codecs-opus"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/kryx-flac"><img width="49%" src="./assets/cards/kryx-flac.svg" alt="kryx-flac"/></a>
   <a href="https://github.com/Brashkie/kryx-wav"><img width="49%" src="./assets/cards/kryx-wav.svg" alt="kryx-wav"/></a>
 </p>
 <p>
@@ -87,16 +91,29 @@ Construyo **backends en Rust**, **frontends en TypeScript** y **librerías nativ
 ### Plataformas, datos e IA
 
 <p>
+  <a href="https://github.com/Brashkie/Cosxamix"><img width="49%" src="./assets/cards/Cosxamix.svg" alt="Cosxamix"/></a>
   <a href="https://github.com/Brashkie/DataHarvest"><img width="49%" src="./assets/cards/DataHarvest.svg" alt="DataHarvest"/></a>
+</p>
+<p>
   <a href="https://github.com/Brashkie/Sythrall"><img width="49%" src="./assets/cards/Sythrall.svg" alt="Sythrall"/></a>
-</p>
-<p>
   <a href="https://github.com/Brashkie/ApexVision-Core"><img width="49%" src="./assets/cards/ApexVision-Core.svg" alt="ApexVision-Core"/></a>
-  <a href="https://github.com/Brashkie/Intellivium"><img width="49%" src="./assets/cards/Intellivium.svg" alt="Intellivium"/></a>
 </p>
 <p>
+  <a href="https://github.com/Brashkie/Intellivium"><img width="49%" src="./assets/cards/Intellivium.svg" alt="Intellivium"/></a>
   <a href="https://github.com/Brashkie/EntheviaX"><img width="49%" src="./assets/cards/EntheviaX.svg" alt="EntheviaX"/></a>
+</p>
+<p>
   <a href="https://github.com/Brashkie/Avenix-Multi"><img width="49%" src="./assets/cards/Avenix-Multi.svg" alt="Avenix-Multi"/></a>
+</p>
+
+### Sistemas y bajo nivel
+
+<p>
+  <a href="https://github.com/Brashkie/Fabianus"><img width="49%" src="./assets/cards/Fabianus.svg" alt="Fabianus"/></a>
+  <a href="https://github.com/Brashkie/Bforthen"><img width="49%" src="./assets/cards/Bforthen.svg" alt="Bforthen"/></a>
+</p>
+<p>
+  <a href="https://github.com/Brashkie/kebitx"><img width="49%" src="./assets/cards/kebitx.svg" alt="kebitx"/></a>
 </p>
 
 ---

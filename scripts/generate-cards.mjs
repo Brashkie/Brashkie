@@ -15,9 +15,10 @@ const OUT_STATS = "assets";
 const REPOS = [
   "WinsiBot", "HepeinBaileys", "HepeinBot-PRO", "waproto", "module-data", "module-media",
   "signalis", "signalis-core", "signalis-noise", "signalis-codec", "signalis-storage",
-  "kryx-core", "kryx-codecs", "kryx-codecs-opus", "kryx-wav", "kryx-ogg",
+  "kryx-core", "kryx-dsp", "kryx-codecs", "kryx-codecs-opus", "kryx-flac", "kryx-wav", "kryx-ogg",
   "ansimax", "strenor", "vekziun", "ws", "ultra-parquet-converter",
-  "DataHarvest", "Sythrall", "ApexVision-Core", "Intellivium", "EntheviaX", "Avenix-Multi",
+  "Cosxamix", "DataHarvest", "Sythrall", "ApexVision-Core", "Intellivium", "EntheviaX", "Avenix-Multi",
+  "Fabianus", "Bforthen", "kebitx",
 ];
 
 const LANG_COLORS = {
