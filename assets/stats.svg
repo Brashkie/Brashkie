@@ -7,7 +7,7 @@
   </style>
   <rect x="0.5" y="0.5" width="399" height="169" rx="6" fill="#ffffff" stroke="#d0d7de"/>
   <text x="25" y="38" class="h">Estadísticas de GitHub</text>
-  <text x="25" y="72" class="k">Repositorios públicos</text><text x="375" y="72" text-anchor="end" class="v">49</text>
+  <text x="25" y="72" class="k">Repositorios públicos</text><text x="375" y="72" text-anchor="end" class="v">50</text>
   <text x="25" y="98" class="k">Estrellas totales</text><text x="375" y="98" text-anchor="end" class="v">13</text>
   <text x="25" y="124" class="k">Forks totales</text><text x="375" y="124" text-anchor="end" class="v">2</text>
   <text x="25" y="150" class="k">Seguidores</text><text x="375" y="150" text-anchor="end" class="v">4</text>
