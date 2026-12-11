@@ -30,94 +30,94 @@ Construyo **backends en Rust**, **frontends en TypeScript** y **librerías nativ
 ### Bots de WhatsApp — Hepein
 
 <p>
-  <a href="https://github.com/Brashkie/WinsiBot"><img width="49%" src="./assets/cards/WinsiBot.svg" alt="WinsiBot"/></a>
-  <a href="https://github.com/Brashkie/HepeinBaileys"><img width="49%" src="./assets/cards/HepeinBaileys.svg" alt="HepeinBaileys"/></a>
+  <a href="https://github.com/Brashkie/WinsiBot"><img src="./assets/cards/WinsiBot.svg" alt="WinsiBot"/></a>
+  <a href="https://github.com/Brashkie/HepeinBaileys"><img src="./assets/cards/HepeinBaileys.svg" alt="HepeinBaileys"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/HepeinBot-PRO"><img width="49%" src="./assets/cards/HepeinBot-PRO.svg" alt="HepeinBot-PRO"/></a>
-  <a href="https://github.com/Brashkie/waproto"><img width="49%" src="./assets/cards/waproto.svg" alt="waproto"/></a>
+  <a href="https://github.com/Brashkie/HepeinBot-PRO"><img src="./assets/cards/HepeinBot-PRO.svg" alt="HepeinBot-PRO"/></a>
+  <a href="https://github.com/Brashkie/waproto"><img src="./assets/cards/waproto.svg" alt="waproto"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/module-data"><img width="49%" src="./assets/cards/module-data.svg" alt="module-data"/></a>
-  <a href="https://github.com/Brashkie/module-media"><img width="49%" src="./assets/cards/module-media.svg" alt="module-media"/></a>
+  <a href="https://github.com/Brashkie/module-data"><img src="./assets/cards/module-data.svg" alt="module-data"/></a>
+  <a href="https://github.com/Brashkie/module-media"><img src="./assets/cards/module-media.svg" alt="module-media"/></a>
 </p>
 
 ### Criptografía — Signalis
 
 <p>
-  <a href="https://github.com/Brashkie/signalis"><img width="49%" src="./assets/cards/signalis.svg" alt="signalis"/></a>
-  <a href="https://github.com/Brashkie/signalis-core"><img width="49%" src="./assets/cards/signalis-core.svg" alt="signalis-core"/></a>
+  <a href="https://github.com/Brashkie/signalis"><img src="./assets/cards/signalis.svg" alt="signalis"/></a>
+  <a href="https://github.com/Brashkie/signalis-core"><img src="./assets/cards/signalis-core.svg" alt="signalis-core"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/signalis-noise"><img width="49%" src="./assets/cards/signalis-noise.svg" alt="signalis-noise"/></a>
-  <a href="https://github.com/Brashkie/signalis-codec"><img width="49%" src="./assets/cards/signalis-codec.svg" alt="signalis-codec"/></a>
+  <a href="https://github.com/Brashkie/signalis-noise"><img src="./assets/cards/signalis-noise.svg" alt="signalis-noise"/></a>
+  <a href="https://github.com/Brashkie/signalis-codec"><img src="./assets/cards/signalis-codec.svg" alt="signalis-codec"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/signalis-storage"><img width="49%" src="./assets/cards/signalis-storage.svg" alt="signalis-storage"/></a>
+  <a href="https://github.com/Brashkie/signalis-storage"><img src="./assets/cards/signalis-storage.svg" alt="signalis-storage"/></a>
 </p>
 
 ### Multimedia — Kryx
 
 <p>
-  <a href="https://github.com/Brashkie/kryx-core"><img width="49%" src="./assets/cards/kryx-core.svg" alt="kryx-core"/></a>
-  <a href="https://github.com/Brashkie/kryx-dsp"><img width="49%" src="./assets/cards/kryx-dsp.svg" alt="kryx-dsp"/></a>
+  <a href="https://github.com/Brashkie/kryx-core"><img src="./assets/cards/kryx-core.svg" alt="kryx-core"/></a>
+  <a href="https://github.com/Brashkie/kryx-dsp"><img src="./assets/cards/kryx-dsp.svg" alt="kryx-dsp"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/kryx-codecs"><img width="49%" src="./assets/cards/kryx-codecs.svg" alt="kryx-codecs"/></a>
-  <a href="https://github.com/Brashkie/kryx-codecs-opus"><img width="49%" src="./assets/cards/kryx-codecs-opus.svg" alt="kryx-codecs-opus"/></a>
+  <a href="https://github.com/Brashkie/kryx-codecs"><img src="./assets/cards/kryx-codecs.svg" alt="kryx-codecs"/></a>
+  <a href="https://github.com/Brashkie/kryx-codecs-opus"><img src="./assets/cards/kryx-codecs-opus.svg" alt="kryx-codecs-opus"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/kryx-flac"><img width="49%" src="./assets/cards/kryx-flac.svg" alt="kryx-flac"/></a>
-  <a href="https://github.com/Brashkie/kryx-wav"><img width="49%" src="./assets/cards/kryx-wav.svg" alt="kryx-wav"/></a>
+  <a href="https://github.com/Brashkie/kryx-flac"><img src="./assets/cards/kryx-flac.svg" alt="kryx-flac"/></a>
+  <a href="https://github.com/Brashkie/kryx-wav"><img src="./assets/cards/kryx-wav.svg" alt="kryx-wav"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/kryx-ogg"><img width="49%" src="./assets/cards/kryx-ogg.svg" alt="kryx-ogg"/></a>
+  <a href="https://github.com/Brashkie/kryx-ogg"><img src="./assets/cards/kryx-ogg.svg" alt="kryx-ogg"/></a>
 </p>
 
 ### Herramientas para Node.js
 
 <p>
-  <a href="https://github.com/Brashkie/ansimax"><img width="49%" src="./assets/cards/ansimax.svg" alt="ansimax"/></a>
-  <a href="https://github.com/Brashkie/strenor"><img width="49%" src="./assets/cards/strenor.svg" alt="strenor"/></a>
+  <a href="https://github.com/Brashkie/ansimax"><img src="./assets/cards/ansimax.svg" alt="ansimax"/></a>
+  <a href="https://github.com/Brashkie/strenor"><img src="./assets/cards/strenor.svg" alt="strenor"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/vekziun"><img width="49%" src="./assets/cards/vekziun.svg" alt="vekziun"/></a>
-  <a href="https://github.com/Brashkie/ws"><img width="49%" src="./assets/cards/ws.svg" alt="ws"/></a>
+  <a href="https://github.com/Brashkie/vekziun"><img src="./assets/cards/vekziun.svg" alt="vekziun"/></a>
+  <a href="https://github.com/Brashkie/ws"><img src="./assets/cards/ws.svg" alt="ws"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/ultra-parquet-converter"><img width="49%" src="./assets/cards/ultra-parquet-converter.svg" alt="ultra-parquet-converter"/></a>
+  <a href="https://github.com/Brashkie/ultra-parquet-converter"><img src="./assets/cards/ultra-parquet-converter.svg" alt="ultra-parquet-converter"/></a>
 </p>
 
 ### Plataformas, datos e IA
 
 <p>
-  <a href="https://github.com/Brashkie/Cosxamix"><img width="49%" src="./assets/cards/Cosxamix.svg" alt="Cosxamix"/></a>
-  <a href="https://github.com/Brashkie/DataHarvest"><img width="49%" src="./assets/cards/DataHarvest.svg" alt="DataHarvest"/></a>
+  <a href="https://github.com/Brashkie/Cosxamix"><img src="./assets/cards/Cosxamix.svg" alt="Cosxamix"/></a>
+  <a href="https://github.com/Brashkie/DataHarvest"><img src="./assets/cards/DataHarvest.svg" alt="DataHarvest"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/Sythrall"><img width="49%" src="./assets/cards/Sythrall.svg" alt="Sythrall"/></a>
-  <a href="https://github.com/Brashkie/ApexVision-Core"><img width="49%" src="./assets/cards/ApexVision-Core.svg" alt="ApexVision-Core"/></a>
+  <a href="https://github.com/Brashkie/Sythrall"><img src="./assets/cards/Sythrall.svg" alt="Sythrall"/></a>
+  <a href="https://github.com/Brashkie/ApexVision-Core"><img src="./assets/cards/ApexVision-Core.svg" alt="ApexVision-Core"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/Intellivium"><img width="49%" src="./assets/cards/Intellivium.svg" alt="Intellivium"/></a>
-  <a href="https://github.com/Brashkie/EntheviaX"><img width="49%" src="./assets/cards/EntheviaX.svg" alt="EntheviaX"/></a>
+  <a href="https://github.com/Brashkie/Intellivium"><img src="./assets/cards/Intellivium.svg" alt="Intellivium"/></a>
+  <a href="https://github.com/Brashkie/EntheviaX"><img src="./assets/cards/EntheviaX.svg" alt="EntheviaX"/></a>
 </p>
 <p>
-  <a href="https://github.com/Brashkie/Avenix-Multi"><img width="49%" src="./assets/cards/Avenix-Multi.svg" alt="Avenix-Multi"/></a>
+  <a href="https://github.com/Brashkie/Avenix-Multi"><img src="./assets/cards/Avenix-Multi.svg" alt="Avenix-Multi"/></a>
 </p>
 
 ### Ecosistema Kebitx
 
 <p>
-  <a href="https://github.com/Brashkie/kebitx"><img width="49%" src="./assets/cards/kebitx.svg" alt="kebitx"/></a>
-  <a href="https://github.com/Brashkie/kebitx-craft"><img width="49%" src="./assets/cards/kebitx-craft.svg" alt="kebitx-craft"/></a>
+  <a href="https://github.com/Brashkie/kebitx"><img src="./assets/cards/kebitx.svg" alt="kebitx"/></a>
+  <a href="https://github.com/Brashkie/kebitx-craft"><img src="./assets/cards/kebitx-craft.svg" alt="kebitx-craft"/></a>
 </p>
 
 ### Sistemas y bajo nivel
 
 <p>
-  <a href="https://github.com/Brashkie/Fabianus"><img width="49%" src="./assets/cards/Fabianus.svg" alt="Fabianus"/></a>
-  <a href="https://github.com/Brashkie/Bforthen"><img width="49%" src="./assets/cards/Bforthen.svg" alt="Bforthen"/></a>
+  <a href="https://github.com/Brashkie/Fabianus"><img src="./assets/cards/Fabianus.svg" alt="Fabianus"/></a>
+  <a href="https://github.com/Brashkie/Bforthen"><img src="./assets/cards/Bforthen.svg" alt="Bforthen"/></a>
 </p>
 
 ---
@@ -202,8 +202,8 @@ Explorando:  Julia · F# · C# · C++
 ## Estadísticas
 
 <p>
-  <img width="49%" src="./assets/stats.svg" alt="Estadísticas de GitHub"/>
-  <img width="49%" src="./assets/langs.svg" alt="Lenguajes más usados"/>
+  <img src="./assets/stats.svg" alt="Estadísticas de GitHub"/>
+  <img src="./assets/langs.svg" alt="Lenguajes más usados"/>
 </p>
 
 ---
