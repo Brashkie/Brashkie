@@ -18,18 +18,18 @@ const REPOS = [
   "kryx-core", "kryx-dsp", "kryx-codecs", "kryx-codecs-opus", "kryx-flac", "kryx-wav", "kryx-ogg",
   "ansimax", "strenor", "vekziun", "ws", "ultra-parquet-converter",
   "Cosxamix", "DataHarvest", "Sythrall", "ApexVision-Core", "Intellivium", "EntheviaX", "Avenix-Multi",
-  "Fabianus", "Bforthen", "kebitx",
+  "kebitx", "kebitx-craft", "Fabianus", "Bforthen",
 ];
 
 const LANG_COLORS = {
   Rust: "#dea584", TypeScript: "#3178c6", JavaScript: "#f1e05a", Python: "#3572A5",
-  Zig: "#ec915c", Go: "#00ADD8", C: "#555555", "C++": "#f34b7d", HTML: "#e34c26",
+  Zig: "#ec915c", Go: "#00ADD8", C: "#555555", Ada: "#02f88c", Assembly: "#6E4C13", Fortran: "#4d41b1", "C++": "#f34b7d", HTML: "#e34c26",
   CSS: "#563d7c", PHP: "#4F5D95", Shell: "#89e051", Julia: "#a270ba", "C#": "#178600",
 };
 
-// Paleta clara, igual a las tarjetas de GitHub.
+// Paleta oscura: título azul, descripción blanca.
 const T = {
-  bg: "#ffffff", border: "#d0d7de", title: "#0969da", text: "#57606a", icon: "#57606a",
+  bg: "#161b2e", border: "#2a3354", title: "#58a6ff", text: "#ffffff", meta: "#9aa6bd", icon: "#9aa6bd",
   font: "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif",
 };
 
@@ -80,7 +80,7 @@ function repoCard(r) {
   <style>
     .title { font: 600 18px ${T.font}; fill: ${T.title}; }
     .desc { font: 400 13px ${T.font}; fill: ${T.text}; }
-    .meta { font: 400 12px ${T.font}; fill: ${T.text}; }
+    .meta { font: 400 12px ${T.font}; fill: ${T.meta}; }
   </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="6" fill="${T.bg}" stroke="${T.border}"/>
   <svg x="25" y="22" width="16" height="16" viewBox="0 0 16 16"><path fill="${T.icon}" d="${ICON_REPO}"/></svg>
@@ -92,7 +92,7 @@ function repoCard(r) {
 }
 
 function statsCard(s) {
-  const W = 400, H = 170;
+  const W = 400, H = 190;
   const rows = [
     ["Repositorios públicos", s.repos],
     ["Estrellas totales", s.stars],
@@ -103,19 +103,19 @@ function statsCard(s) {
   <title>Estadísticas de GitHub</title>
   <style>
     .h { font: 600 18px ${T.font}; fill: ${T.title}; }
-    .k { font: 400 14px ${T.font}; fill: ${T.text}; }
-    .v { font: 600 14px ${T.font}; fill: #1f2328; }
+    .k { font: 400 14px ${T.font}; fill: ${T.meta}; }
+    .v { font: 600 14px ${T.font}; fill: ${T.text}; }
   </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="6" fill="${T.bg}" stroke="${T.border}"/>
   <text x="25" y="38" class="h">Estadísticas de GitHub</text>
-  ${rows.map(([k, v], i) => `<text x="25" y="${72 + i * 26}" class="k">${k}</text><text x="${W - 25}" y="${72 + i * 26}" text-anchor="end" class="v">${fmt(v)}</text>`).join("\n  ")}
+  ${rows.map(([k, v], i) => `<text x="25" y="${80 + i * 30}" class="k">${k}</text><text x="${W - 25}" y="${80 + i * 30}" text-anchor="end" class="v">${fmt(v)}</text>`).join("\n  ")}
 </svg>
 `;
 }
 
 function langsCard(langs) {
-  const W = 400, H = 170;
-  const top = langs.slice(0, 6);
+  const W = 400, H = 190;
+  const top = langs.slice(0, 7);
   const total = top.reduce((a, [, n]) => a + n, 0) || 1;
   let bx = 25;
   const barW = W - 50;
@@ -127,15 +127,15 @@ function langsCard(langs) {
   }).join("");
   const items = top.map(([l, n], i) => {
     const col = i % 2, row = Math.floor(i / 2);
-    const x = 25 + col * 180, y = 92 + row * 26;
+    const x = 25 + col * 180, y = 90 + row * 27;
     return `<circle cx="${x + 5}" cy="${y - 4}" r="5" fill="${LANG_COLORS[l] || "#8b949e"}"/><text x="${x + 16}" y="${y}" class="k">${esc(l)} <tspan class="p">${((n / total) * 100).toFixed(1)}%</tspan></text>`;
   }).join("\n  ");
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="Lenguajes más usados">
   <title>Lenguajes más usados</title>
   <style>
     .h { font: 600 18px ${T.font}; fill: ${T.title}; }
-    .k { font: 400 13px ${T.font}; fill: #1f2328; }
-    .p { fill: ${T.text}; }
+    .k { font: 400 13px ${T.font}; fill: ${T.text}; }
+    .p { fill: ${T.meta}; }
   </style>
   <rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="6" fill="${T.bg}" stroke="${T.border}"/>
   <text x="25" y="38" class="h">Lenguajes más usados</text>
@@ -162,11 +162,15 @@ async function loadLive() {
     all.push(...batch);
     if (batch.length < 100) break;
   }
+  for (const r of all) {
+    if (r.fork) continue;
+    try { r.langs = await gh(`/repos/${USER}/${r.name}/languages`); } catch { r.langs = null; }
+  }
   return {
     followers: user.followers,
     repos: all.map((r) => ({
       name: r.name, description: r.description, language: r.language,
-      stars: r.stargazers_count, forks: r.forks_count, fork: r.fork, size: r.size,
+      stars: r.stargazers_count, forks: r.forks_count, fork: r.fork, size: r.size, langs: r.langs,
     })),
   };
 }
@@ -195,7 +199,15 @@ async function main() {
   await writeFile(join(OUT_STATS, "stats.svg"), statsCard(stats));
 
   const count = {};
-  for (const r of own) if (r.language) count[r.language] = (count[r.language] || 0) + 1;
+  for (const r of own) {
+    // En vivo: bytes de código por lenguaje (API /languages). Sin red: lista de lenguajes del seed.
+    if (r.langs && Object.keys(r.langs).length) {
+      const tot = Object.values(r.langs).reduce((a, b) => a + b, 0);
+      for (const [l, b] of Object.entries(r.langs)) count[l] = (count[l] || 0) + b / tot;
+    } else if (Array.isArray(r.languages)) {
+      for (const l of r.languages) count[l] = (count[l] || 0) + 1 / r.languages.length;
+    } else if (r.language) count[r.language] = (count[r.language] || 0) + 1;
+  }
   const langs = Object.entries(count).sort((a, b) => b[1] - a[1]);
   await writeFile(join(OUT_STATS, "langs.svg"), langsCard(langs));
 

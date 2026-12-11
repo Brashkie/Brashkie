@@ -106,14 +106,18 @@ Construyo **backends en Rust**, **frontends en TypeScript** y **librerías nativ
   <a href="https://github.com/Brashkie/Avenix-Multi"><img width="49%" src="./assets/cards/Avenix-Multi.svg" alt="Avenix-Multi"/></a>
 </p>
 
+### Ecosistema Kebitx
+
+<p>
+  <a href="https://github.com/Brashkie/kebitx"><img width="49%" src="./assets/cards/kebitx.svg" alt="kebitx"/></a>
+  <a href="https://github.com/Brashkie/kebitx-craft"><img width="49%" src="./assets/cards/kebitx-craft.svg" alt="kebitx-craft"/></a>
+</p>
+
 ### Sistemas y bajo nivel
 
 <p>
   <a href="https://github.com/Brashkie/Fabianus"><img width="49%" src="./assets/cards/Fabianus.svg" alt="Fabianus"/></a>
   <a href="https://github.com/Brashkie/Bforthen"><img width="49%" src="./assets/cards/Bforthen.svg" alt="Bforthen"/></a>
-</p>
-<p>
-  <a href="https://github.com/Brashkie/kebitx"><img width="49%" src="./assets/cards/kebitx.svg" alt="kebitx"/></a>
 </p>
 
 ---
@@ -122,7 +126,7 @@ Construyo **backends en Rust**, **frontends en TypeScript** y **librerías nativ
 
 ```text
 Principal:   Rust · TypeScript · JavaScript · Python · SQL
-También:     Zig · PHP · HTML/CSS · Google Apps Script
+También:     Zig · Ada/SPARK · ASM · C · PHP · HTML/CSS · Google Apps Script
 Explorando:  Julia · F# · C# · C++
 ```
 
@@ -131,6 +135,8 @@ Explorando:  Julia · F# · C# · C++
 **Lenguajes**<br>
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=white)
+![Ada](https://img.shields.io/badge/Ada%2FSPARK-02F88C?style=for-the-badge&logo=ada&logoColor=black)
+![Assembly](https://img.shields.io/badge/ASM-6E4C13?style=for-the-badge&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=yellow)

@@ -1,17 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="400" height="170" viewBox="0 0 400 170" role="img" aria-label="Lenguajes más usados">
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="190" viewBox="0 0 400 190" role="img" aria-label="Lenguajes más usados">
   <title>Lenguajes más usados</title>
   <style>
-    .h { font: 600 18px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #0969da; }
-    .k { font: 400 13px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #1f2328; }
-    .p { fill: #57606a; }
+    .h { font: 600 18px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #58a6ff; }
+    .k { font: 400 13px -apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif; fill: #ffffff; }
+    .p { fill: #9aa6bd; }
   </style>
-  <rect x="0.5" y="0.5" width="399" height="169" rx="6" fill="#ffffff" stroke="#d0d7de"/>
+  <rect x="0.5" y="0.5" width="399" height="189" rx="6" fill="#161b2e" stroke="#2a3354"/>
   <text x="25" y="38" class="h">Lenguajes más usados</text>
   <clipPath id="c"><rect x="25" y="54" width="350" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#c)"><rect x="25" y="54" width="124.44444444444444" height="8" fill="#dea584"/><rect x="149.44444444444446" y="54" width="108.88888888888889" height="8" fill="#3178c6"/><rect x="258.33333333333337" y="54" width="77.77777777777777" height="8" fill="#f1e05a"/><rect x="336.11111111111114" y="54" width="31.11111111111111" height="8" fill="#3572A5"/><rect x="367.22222222222223" y="54" width="7.777777777777778" height="8" fill="#ec915c"/></g>
-  <circle cx="30" cy="88" r="5" fill="#dea584"/><text x="41" y="92" class="k">Rust <tspan class="p">35.6%</tspan></text>
-  <circle cx="210" cy="88" r="5" fill="#3178c6"/><text x="221" y="92" class="k">TypeScript <tspan class="p">31.1%</tspan></text>
-  <circle cx="30" cy="114" r="5" fill="#f1e05a"/><text x="41" y="118" class="k">JavaScript <tspan class="p">22.2%</tspan></text>
-  <circle cx="210" cy="114" r="5" fill="#3572A5"/><text x="221" y="118" class="k">Python <tspan class="p">8.9%</tspan></text>
-  <circle cx="30" cy="140" r="5" fill="#ec915c"/><text x="41" y="144" class="k">Zig <tspan class="p">2.2%</tspan></text>
+  <g clip-path="url(#c)"><rect x="25" y="54" width="125.50317796610166" height="8" fill="#dea584"/><rect x="150.50317796610165" y="54" width="124.20550847457628" height="8" fill="#3178c6"/><rect x="274.7086864406779" y="54" width="44.49152542372881" height="8" fill="#f1e05a"/><rect x="319.20021186440675" y="54" width="29.66101694915254" height="8" fill="#3572A5"/><rect x="348.8612288135593" y="54" width="12.420550847457626" height="8" fill="#ec915c"/><rect x="361.2817796610169" y="54" width="6.859110169491525" height="8" fill="#555555"/><rect x="368.14088983050846" y="54" width="6.859110169491525" height="8" fill="#6E4C13"/></g>
+  <circle cx="30" cy="86" r="5" fill="#dea584"/><text x="41" y="90" class="k">Rust <tspan class="p">35.9%</tspan></text>
+  <circle cx="210" cy="86" r="5" fill="#3178c6"/><text x="221" y="90" class="k">TypeScript <tspan class="p">35.5%</tspan></text>
+  <circle cx="30" cy="113" r="5" fill="#f1e05a"/><text x="41" y="117" class="k">JavaScript <tspan class="p">12.7%</tspan></text>
+  <circle cx="210" cy="113" r="5" fill="#3572A5"/><text x="221" y="117" class="k">Python <tspan class="p">8.5%</tspan></text>
+  <circle cx="30" cy="140" r="5" fill="#ec915c"/><text x="41" y="144" class="k">Zig <tspan class="p">3.5%</tspan></text>
+  <circle cx="210" cy="140" r="5" fill="#555555"/><text x="221" y="144" class="k">C <tspan class="p">2.0%</tspan></text>
+  <circle cx="30" cy="167" r="5" fill="#6E4C13"/><text x="41" y="171" class="k">Assembly <tspan class="p">2.0%</tspan></text>
 </svg>

@@ -6,7 +6,11 @@
       "description": "Bot de WhatsApp con IA, gacha, RPG y economía para grupos muy activos. TypeScript · Rust, binarios precompilados para 6 plataformas.",
       "language": "TypeScript",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "languages": [
+        "TypeScript",
+        "Rust"
+      ]
     },
     {
       "name": "HepeinBaileys",
@@ -97,7 +101,11 @@
       "description": "Opus audio encoder/decoder for the Kryx multimedia ecosystem — bindings to libopus 1.5.2 via Zig FFI",
       "language": "Rust",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "languages": [
+        "Rust",
+        "Zig"
+      ]
     },
     {
       "name": "kryx-wav",
@@ -153,14 +161,24 @@
       "description": "Professional web scraping & data analytics platform — Flask + Celery + React/TanStack + PostgreSQL + Playwright.",
       "language": "Rust",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "languages": [
+        "Python",
+        "TypeScript",
+        "Rust"
+      ]
     },
     {
       "name": "Sythrall",
       "description": "Enterprise code intelligence platform. Frontend: Vite + TypeScript · Backend: FastAPI + Python · Dockerized",
       "language": "Rust",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "languages": [
+        "TypeScript",
+        "Python",
+        "Rust"
+      ]
     },
     {
       "name": "ApexVision-Core",
@@ -216,14 +234,29 @@
       "description": "Motor autónomo de descubrimiento de fórmulas y algoritmos matemáticos (Rust, C, Zig, Fortran, Ada/SPARK, ASM)",
       "language": "Rust",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "languages": [
+        "Rust",
+        "C",
+        "Zig",
+        "Fortran",
+        "Ada",
+        "Assembly"
+      ]
     },
     {
       "name": "Fabianus",
       "description": "A RISC-V kernel written from scratch, with formally verified core components in SPARK/Ada.",
       "language": "Zig",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "languages": [
+        "Zig",
+        "Ada",
+        "Assembly",
+        "Rust",
+        "C"
+      ]
     },
     {
       "name": "kebitx",
@@ -231,6 +264,19 @@
       "language": null,
       "stars": 0,
       "forks": 0
+    },
+    {
+      "name": "kebitx-craft",
+      "description": "Motor sandbox de vóxeles nativo, sin dependencias y renderizado 100% por CPU (Rust + Zig + C). Parte del ecosistema Kebitx.",
+      "language": "Rust",
+      "stars": 0,
+      "forks": 0,
+      "languages": [
+        "Rust",
+        "Zig",
+        "C",
+        "Assembly"
+      ]
     }
   ]
 }
