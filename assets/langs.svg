@@ -8,10 +8,10 @@
   <rect x="0.5" y="0.5" width="399" height="189" rx="6" fill="#161b2e" stroke="#2a3354"/>
   <text x="25" y="38" class="h">Lenguajes más usados</text>
   <clipPath id="c"><rect x="25" y="54" width="350" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#c)"><rect x="25" y="54" width="121.59046336795905" height="8" fill="#3178c6"/><rect x="146.59046336795905" y="54" width="99.0025673093234" height="8" fill="#dea584"/><rect x="245.59303067728246" y="54" width="88.39917998567878" height="8" fill="#f1e05a"/><rect x="333.99221066296127" y="54" width="29.84112129674968" height="8" fill="#3572A5"/><rect x="363.83333195971096" y="54" width="4.912452941708945" height="8" fill="#ec915c"/><rect x="368.7457849014199" y="54" width="3.4069103020304254" height="8" fill="#02f88c"/><rect x="372.1526952034503" y="54" width="2.847304796549798" height="8" fill="#555555"/></g>
-  <circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="k">TypeScript <tspan class="p">34.7%</tspan></text>
-  <circle cx="210" cy="86" r="5" fill="#dea584"/><text x="221" y="90" class="k">Rust <tspan class="p">28.3%</tspan></text>
-  <circle cx="30" cy="113" r="5" fill="#f1e05a"/><text x="41" y="117" class="k">JavaScript <tspan class="p">25.3%</tspan></text>
+  <g clip-path="url(#c)"><rect x="25" y="54" width="121.24679586018173" height="8" fill="#3178c6"/><rect x="146.24679586018175" y="54" width="99.72315143225622" height="8" fill="#dea584"/><rect x="245.96994729243795" y="54" width="88.27245023805185" height="8" fill="#f1e05a"/><rect x="334.2423975304898" y="54" width="29.840702692963728" height="8" fill="#3572A5"/><rect x="364.0831002234535" y="54" width="4.884960533161422" height="8" fill="#ec915c"/><rect x="368.96806075661493" y="54" width="3.4068625107448147" height="8" fill="#02f88c"/><rect x="372.37492326735975" y="54" width="2.6250767326403275" height="8" fill="#555555"/></g>
+  <circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="k">TypeScript <tspan class="p">34.6%</tspan></text>
+  <circle cx="210" cy="86" r="5" fill="#dea584"/><text x="221" y="90" class="k">Rust <tspan class="p">28.5%</tspan></text>
+  <circle cx="30" cy="113" r="5" fill="#f1e05a"/><text x="41" y="117" class="k">JavaScript <tspan class="p">25.2%</tspan></text>
   <circle cx="210" cy="113" r="5" fill="#3572A5"/><text x="221" y="117" class="k">Python <tspan class="p">8.5%</tspan></text>
   <circle cx="30" cy="140" r="5" fill="#ec915c"/><text x="41" y="144" class="k">Zig <tspan class="p">1.4%</tspan></text>
   <circle cx="210" cy="140" r="5" fill="#02f88c"/><text x="221" y="144" class="k">Ada <tspan class="p">1.0%</tspan></text>
