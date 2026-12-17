@@ -8,8 +8,8 @@
   <rect x="0.5" y="0.5" width="399" height="189" rx="6" fill="#161b2e" stroke="#2a3354"/>
   <text x="25" y="38" class="h">Lenguajes más usados</text>
   <clipPath id="c"><rect x="25" y="54" width="350" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#c)"><rect x="25" y="54" width="121.36268774379153" height="8" fill="#3178c6"/><rect x="146.36268774379153" y="54" width="99.58246339220564" height="8" fill="#dea584"/><rect x="245.94515113599715" y="54" width="88.297807476869" height="8" fill="#f1e05a"/><rect x="334.2429586128661" y="54" width="29.840291896170804" height="8" fill="#3572A5"/><rect x="364.08325050903693" y="54" width="4.884893285210151" height="8" fill="#ec915c"/><rect x="368.96814379424706" y="54" width="3.4068156107703826" height="8" fill="#02f88c"/><rect x="372.3749594050174" y="54" width="2.62504059498251" height="8" fill="#555555"/></g>
-  <circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="k">TypeScript <tspan class="p">34.7%</tspan></text>
+  <g clip-path="url(#c)"><rect x="25" y="54" width="121.02707094274662" height="8" fill="#3178c6"/><rect x="146.0270709427466" y="54" width="99.84848537188425" height="8" fill="#dea584"/><rect x="245.87555631463084" y="54" width="88.36740229823533" height="8" fill="#f1e05a"/><rect x="334.2429586128662" y="54" width="29.84029189617081" height="8" fill="#3572A5"/><rect x="364.083250509037" y="54" width="4.884893285210152" height="8" fill="#ec915c"/><rect x="368.9681437942471" y="54" width="3.406815610770383" height="8" fill="#02f88c"/><rect x="372.3749594050175" y="54" width="2.6250405949825106" height="8" fill="#555555"/></g>
+  <circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="k">TypeScript <tspan class="p">34.6%</tspan></text>
   <circle cx="210" cy="86" r="5" fill="#dea584"/><text x="221" y="90" class="k">Rust <tspan class="p">28.5%</tspan></text>
   <circle cx="30" cy="113" r="5" fill="#f1e05a"/><text x="41" y="117" class="k">JavaScript <tspan class="p">25.2%</tspan></text>
   <circle cx="210" cy="113" r="5" fill="#3572A5"/><text x="221" y="117" class="k">Python <tspan class="p">8.5%</tspan></text>
