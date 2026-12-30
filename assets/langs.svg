@@ -8,12 +8,12 @@
   <rect x="0.5" y="0.5" width="399" height="189" rx="6" fill="#161b2e" stroke="#2a3354"/>
   <text x="25" y="38" class="h">Lenguajes más usados</text>
   <clipPath id="c"><rect x="25" y="54" width="350" height="8" rx="4"/></clipPath>
-  <g clip-path="url(#c)"><rect x="25" y="54" width="116.3343501268429" height="8" fill="#3178c6"/><rect x="141.3343501268429" y="54" width="105.01675564048035" height="8" fill="#dea584"/><rect x="246.35110576732325" y="54" width="85.2050763218798" height="8" fill="#f1e05a"/><rect x="331.55618208920305" y="54" width="28.56755697659569" height="8" fill="#3572A5"/><rect x="360.12373906579876" y="54" width="8.594842246056224" height="8" fill="#ec915c"/><rect x="368.71858131185496" y="54" width="3.409910188217373" height="8" fill="#02f88c"/><rect x="372.12849150007236" y="54" width="2.8715084999276645" height="8" fill="#555555"/></g>
+  <g clip-path="url(#c)"><rect x="25" y="54" width="116.33035685468056" height="8" fill="#3178c6"/><rect x="141.33035685468056" y="54" width="105.05632729836096" height="8" fill="#dea584"/><rect x="246.38668415304153" y="54" width="85.20215158762036" height="8" fill="#f1e05a"/><rect x="331.5888357406619" y="54" width="28.566576371727944" height="8" fill="#3572A5"/><rect x="360.15541211238985" y="54" width="8.566180638317276" height="8" fill="#ec915c"/><rect x="368.72159275070715" y="54" width="3.4054971562506817" height="8" fill="#02f88c"/><rect x="372.12708990695785" y="54" width="2.8729100930422162" height="8" fill="#555555"/></g>
   <circle cx="30" cy="86" r="5" fill="#3178c6"/><text x="41" y="90" class="k">TypeScript <tspan class="p">33.2%</tspan></text>
   <circle cx="210" cy="86" r="5" fill="#dea584"/><text x="221" y="90" class="k">Rust <tspan class="p">30.0%</tspan></text>
   <circle cx="30" cy="113" r="5" fill="#f1e05a"/><text x="41" y="117" class="k">JavaScript <tspan class="p">24.3%</tspan></text>
   <circle cx="210" cy="113" r="5" fill="#3572A5"/><text x="221" y="117" class="k">Python <tspan class="p">8.2%</tspan></text>
-  <circle cx="30" cy="140" r="5" fill="#ec915c"/><text x="41" y="144" class="k">Zig <tspan class="p">2.5%</tspan></text>
+  <circle cx="30" cy="140" r="5" fill="#ec915c"/><text x="41" y="144" class="k">Zig <tspan class="p">2.4%</tspan></text>
   <circle cx="210" cy="140" r="5" fill="#02f88c"/><text x="221" y="144" class="k">Ada <tspan class="p">1.0%</tspan></text>
   <circle cx="30" cy="167" r="5" fill="#555555"/><text x="41" y="171" class="k">C <tspan class="p">0.8%</tspan></text>
 </svg>
